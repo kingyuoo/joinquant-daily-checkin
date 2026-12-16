@@ -1,0 +1,35 @@
+# ===== 敏感凭据 (绝不入库) =====
+jq_config.json
+jq_cookies.json
+jq_chrome_profile/
+*.png
+*.log
+
+# ===== 运行态输出 =====
+jq_last_run.json
+jq_codelogin_status.json
+jq_wechat_login_status.json
+jq_wechat_native_status.txt
+jq_qr_login_status.json
+
+# ===== WorkBuddy 工作区内部数据(含任务记忆/账号背景, 绝不入库) =====
+.workbuddy/
+
+# ===== 临时/调试脚本与产物 =====
+_probe_*
+_dbg_*
+_tmp_*
+_gh_*
+jq_code_login.js
+jq_debug_match2.js
+jq_debug_sms_captcha.js
+jq_diag_login.js
+jq_diag_wechat_window.py
+jq_diag_wechat_window.txt
+__pycache__/
+*.pyc
+node_modules/
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db

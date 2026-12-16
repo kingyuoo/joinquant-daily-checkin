@@ -1,0 +1,6 @@
+{
+  "user": "你的聚宽账号(手机号/邮箱)",
+  "pwd": "你的聚宽密码",
+  "headless": true,
+  "maxAttempts": 5
+}
